@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Richard's Cookie Jar | Freshly Baked Memories</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Great+Vibes&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#8b4513",
+                        "accent-blue": "#AEC6CF",
+                        "cream-base": "#FFFDD0",
+                        "background-light": "#FFFDD0",
+                        "background-dark": "#211811",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"],
+                        "script": ["Great Vibes", "cursive"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>.polaroid-tilt-left {
+    transform: rotate(-2deg);
+    transition: transform 0.3s ease
+    }
+.polaroid-tilt-right {
+    transform: rotate(2deg);
+    transition: transform 0.3s ease
+    }
+.polaroid-card:hover {
+    transform: rotate(0deg) scale(1.02);
+    z-index: 10
+    }
+.parchment-texture {
+    background-color: #FFFDD0;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAqYwN_TLY7uE3VM6s-5CfZAs9XLnLXZWm4ZvjVp013mdLCXh-8aIYgjxHd1oKY_HKE7D1X052r2oHPFjiR4VTYbK0lwrVgE_rlr_o249aL85g35MxQS64Y57i73u8mZukAPIJ5FpjqkqA3zshiEOgjgZxTsm6yZ9L8uLDm1Q2fPq-IfxTLo6J4pjIipthRyb6IuB47WugmckceYqGkYt9BcRjDG0rO4eF4kDY6F0ayGGWbcUcpNtM1CdIp_CFCim17QFhgzTqax9rB)
+    }
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#171411] dark:text-white">
+<!-- Sticky Header -->
+<header class="sticky top-0 z-50 w-full bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-primary/10 px-6 lg:px-40 py-4">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary p-2 rounded-lg">
+<span class="material-symbols-outlined text-white">cookie</span>
+</div>
+<h1 class="text-primary dark:text-accent-blue text-xl lg:text-2xl font-bold tracking-tight">Richard's Cookie Jar</h1>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden md:flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-xl font-bold hover:bg-primary/90 transition-colors" href="tel:+17149626500">
+<span class="material-symbols-outlined text-sm">call</span>
+                    +1 714-962-6500
+                </a>
+<button class="md:hidden p-2 text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="px-4 lg:px-40 py-8">
+<div class="max-w-[1200px] mx-auto">
+<div class="relative min-h-[500px] flex flex-col items-center justify-center text-center p-8 rounded-xl overflow-hidden shadow-2xl" data-alt="Close up of freshly baked cookies and donuts on a cooling rack" style='background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAW4PcTfxvfspEYZNigTkifKci2Qd8V5KFAX1XMpgQUxLR98tquyw4oDAnKo4_cUL0ucaKsdJBsAXF73IYW8bEA9-LWeE-KiZ7jjYLd93vf9L2BXi-bhskS-M2R26BiQibe7ZsLSDnSR0NhQZUx5ZJAd6w1Ddi1tYkUBwup6JHMVGCk78mT7W8o39rDgIZOSEvywWDgOJnxEbUdLvkfHMkY_x-h_D7TOHxkxqPguUd8EykiXn6EGVqAZknj9ZQS1jEElZtIszefHD4D"); background-size: cover; background-position: center;'>
+<div class="z-10 flex flex-col items-center gap-6">
+<h2 class="font-script text-white text-5xl md:text-7xl">Freshly Baked Memories</h2>
+<p class="text-white text-lg md:text-xl max-w-2xl font-medium opacity-90 italic">
+                        Serving Fountain Valley’s favorite treats since 1970. Straight from our oven to your heart.
+                    </p>
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl text-lg font-bold transition-transform hover:scale-105 shadow-xl">
+                        Browse the Jar
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Top Picks (Polaroid Grid) -->
+<section class="px-4 lg:px-40 py-16 bg-white/50 dark:bg-white/5">
+<div class="max-w-[1200px] mx-auto">
+<h2 class="text-primary text-3xl md:text-4xl font-bold text-center mb-12">Top Picks from the Jar</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-4">
+<!-- Polaroid 1 -->
+<div class="polaroid-card polaroid-tilt-left bg-white p-4 pb-12 shadow-xl border border-gray-100 dark:bg-gray-100">
+<div class="aspect-square overflow-hidden rounded-sm mb-4">
+<img alt="" class="w-full h-full object-cover" data-alt="A stack of warm glazed donuts with sugar sprinkles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3sAcaPb_xVBKGV8hriJE5MRnsLG8lE8yFJrFBzjQAH6lJ34ynW4F0w8X3lVF58FjhSdnAWnD_xQ5PX5P86TTp5AIg01A2MtmgxRO-6gXqdxuRrcQ2BN728cN3PG7M2GD8pMYY7WafppEzzG3wxAYXdfPYWnJWfpLlLkNDYjeY76L781MBqe-_9kMxTnJAN4oqAe2eERIzUVCaOJQwG06tOhfdD13TH_pymXCMweJDXKmyTEj6i2fmODO_MUrK-pIhJ81EWmQHEXps"/>
+</div>
+<p class="font-script text-3xl text-gray-800 text-center">Warm Donuts</p>
+<p class="text-sm text-gray-500 text-center mt-1">Warm &amp; Glazed</p>
+</div>
+<!-- Polaroid 2 -->
+<div class="polaroid-card polaroid-tilt-right bg-white p-4 pb-12 shadow-xl border border-gray-100 dark:bg-gray-100">
+<div class="aspect-square overflow-hidden rounded-sm mb-4">
+<img alt="" class="w-full h-full object-cover" data-alt="Gooey cinnamon rolls with thick white icing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkrttjrBifF9uZORVMgvrQ3hmp26qerotLU3w-liDbaydPNn0vk51EBm_8qeyzwJjZgEgtx2Kmt58Szecci0HLjTVco-ocGI5kWOnrZWwfB_G4OmVZF6SvF4sT5cbhQe3kwCtw3K1lvVHXudlnNz-452VHmuo2FpFlrbQtCCMHkPzPf0Bhk7TiEuiOvWqHpB0zVVHGP1976HiRKTfwNLgzpgZ1ei7ReEqBFwMccQf6IjJJs-qb5-BAVeA3uUdDeJHCXVIuBNP8c2Rx"/>
+</div>
+<p class="font-script text-3xl text-gray-800 text-center">Cinnamon Rolls</p>
+<p class="text-sm text-gray-500 text-center mt-1">Extra Gooey</p>
+</div>
+<!-- Polaroid 3 -->
+<div class="polaroid-card polaroid-tilt-left bg-white p-4 pb-12 shadow-xl border border-gray-100 dark:bg-gray-100">
+<div class="aspect-square overflow-hidden rounded-sm mb-4">
+<img alt="" class="w-full h-full object-cover" data-alt="Assorted classic chocolate chip and oatmeal cookies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV8X3L9wZ-tjMua4Nkv98Irp909Oh9wrrJVIzKVoeu2cmQmzQl5yOuHL9WRNaQJxTu7jMhacspLtz0sWechCyr92HuRBvTw677TFXQaqVSvAWq04l8HhsrzuVOBCWULJ6shwNZwdrnmPf2ta9Iklf12xl_XVc42ak2jw-uC7m852u-xh6-ckPie5SWStzVkjBfxgXcxiP06xDg_-qDEj_dS6rE02C4HJ96XIZyzFMgBmHz472zA-h5Ypexrv6UWWtnk0JQkHuEVW8l"/>
+</div>
+<p class="font-script text-3xl text-gray-800 text-center">Classic Cookies</p>
+<p class="text-sm text-gray-500 text-center mt-1">The Originals</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Meet the Makers -->
+<section class="px-4 lg:px-40 py-20">
+<div class="max-w-[1200px] mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<h2 class="text-primary text-4xl font-bold italic">Meet the Makers</h2>
+<p class="text-lg leading-relaxed text-gray-700 dark:text-gray-300">
+                    Rooted in Fountain Valley, we’ve been perfecting the art of the cookie for decades. Our heritage is baked into every batch, using the same family recipes Richard started with back in 1970.
+                </p>
+<p class="text-lg leading-relaxed text-gray-700 dark:text-gray-300">
+                    Walking into our shop is like walking into Grandma's kitchen—the aroma of warm cinnamon and melting chocolate is our way of saying, "Welcome home."
+                </p>
+<div class="flex gap-4 items-center text-primary font-bold">
+<span class="material-symbols-outlined">history_edu</span>
+<span>Legacy established over 50 years ago</span>
+</div>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-2xl border-8 border-white dark:border-gray-800">
+<img alt="" class="w-full h-[400px] object-cover" data-alt="The interior of a cozy, traditional bakery with wooden counters" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkx4TMzW7_Rue6diCrCSiVbJlD07WkoSvRc5pMsQw895r-L67XExThE5525NuGCsAvMy1WafbRw1QYQ928284qQeqdW9c19MjoPZnZyiLpPMw_8F9vg5Rz7PfTpmFelh77iePIz7VcmXW2xV1ntQzR1okQQTNtYG7wECsEY1xSmWPaCTP9xAmvKydulRo4DEBUG0cEAOYjojykqtAYti-DKYAnd7fGzymvH9mg0-xlts_kdRguutejZ54f3bGNEtCBY0m2-j4gSiPF"/>
+</div>
+</div>
+</section>
+<!-- Community Wall -->
+<section class="parchment-texture px-4 lg:px-40 py-20 border-y border-primary/10">
+<div class="max-w-[1200px] mx-auto">
+<h2 class="text-primary text-3xl font-bold text-center mb-16 italic underline decoration-accent-blue underline-offset-8">Words from the Jar</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="relative bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-md border-l-4 border-accent-blue">
+<p class="italic text-gray-700 dark:text-gray-200 mb-4">"The cinnamon rolls are legendary. My kids call them 'cloud cakes' because they're so fluffy!"</p>
+<p class="font-bold text-primary">— Sarah M., Fountain Valley</p>
+<div class="absolute -bottom-2 left-6 w-4 h-4 bg-white dark:bg-gray-800 rotate-45 border-r border-b border-gray-100"></div>
+</div>
+<!-- Testimonial 2 -->
+<div class="relative bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-md border-l-4 border-accent-blue">
+<p class="italic text-gray-700 dark:text-gray-200 mb-4">"Best classic cookies in OC. It tastes exactly like childhood every single time."</p>
+<p class="font-bold text-primary">— David K.</p>
+<div class="absolute -bottom-2 left-6 w-4 h-4 bg-white dark:bg-gray-800 rotate-45 border-r border-b border-gray-100"></div>
+</div>
+<!-- Testimonial 3 -->
+<div class="relative bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-md border-l-4 border-accent-blue">
+<p class="italic text-gray-700 dark:text-gray-200 mb-4">"Don't miss the warm glaze donuts on Saturday mornings. Get there early!"</p>
+<p class="font-bold text-primary">— Jessica L.</p>
+<div class="absolute -bottom-2 left-6 w-4 h-4 bg-white dark:bg-gray-800 rotate-45 border-r border-b border-gray-100"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer / Visit -->
+<footer class="px-4 lg:px-40 py-16 bg-background-light dark:bg-background-dark">
+<div class="max-w-[1200px] mx-auto">
+<div class="grid md:grid-cols-2 gap-12 mb-12">
+<div>
+<h2 class="text-primary text-3xl font-bold mb-6 italic">Visit the Jar</h2>
+<div class="space-y-4 text-lg">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p>16111 Harbor Blvd,<br/>Fountain Valley, CA 92708</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p>Tue-Sat: 6am - 2pm | Sun: 7am - 12pm</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">phone</span>
+<p>+1 714-962-6500</p>
+</div>
+</div>
+<!-- Pro-Tip Card -->
+<div class="mt-8 bg-accent-blue/20 p-6 rounded-xl border-2 border-accent-blue/30 flex gap-4">
+<div class="bg-accent-blue p-2 rounded-full h-fit">
+<span class="material-symbols-outlined text-white">info</span>
+</div>
+<div>
+<p class="font-bold text-primary mb-1">Pro-Tip!</p>
+<p class="text-sm">We love cash and Venmo! Help us keep the jar full by using these preferred payment methods.</p>
+</div>
+</div>
+</div>
+<div class="h-full min-h-[300px] rounded-2xl overflow-hidden shadow-inner grayscale hover:grayscale-0 transition-all duration-500 border-2 border-primary/5">
+<!-- Representing Map -->
+<div class="w-full h-full bg-gray-200 flex flex-col items-center justify-center p-8 text-center" data-location="Fountain Valley, California" style='background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBiFH3N2oOW6eMFxGD22vBw1x17LDboLEZ0Gw35mGwRe-vpEWezShAPDy93JcC3YkQJcEPrL_RpLgKsGYy5Y1nva8PMBbVueNqU_NjiPjfz0qiEnGD11vV8QshquJWtXwhJ0pZt7C5XZ7EanKUD65I5owkalDWN-rNhe_PsHMDbrlccNXtPdQ99mQmWxmctuqqxesbz0-TdgFh__-XkOPJ13Fa5Cl4qnynq73SEojhQRsB3kDBgGRqvvcPUrxrGC16PP2o1ikKjpnRS"); background-size: cover;'>
+<span class="material-symbols-outlined text-primary text-5xl mb-2">map</span>
+<p class="text-primary font-bold">Fountain Valley's Favorite Corner</p>
+<p class="text-xs mt-2 opacity-60 italic">Find us near the corner of Harbor and Edinger</p>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-primary/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm opacity-60">
+<p>© 2024 Richard's Cookie Jar. All Rights Reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
